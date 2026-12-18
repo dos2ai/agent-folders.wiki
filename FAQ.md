@@ -12,6 +12,6 @@
 
 **Does `load-check` change anything?** No. It runs one short Haiku session with no tools and no saved session, from the folder you name, and prints what loaded. Run it only on folders you trust: their project hooks run during the check.
 
-**Can I move an agent's folder?** Yes, with a link at the old path. Memory, trust, worktrees, sandbox rules and scripts that compare real paths still need fixing: [moving.md](https://github.com/dos2ai/agent-folders/blob/main/moving.md) lists each one.
+**Can I move an agent's folder?** Yes, with a link at the old path. Memory, trust, worktrees, sandbox rules and scripts that compare real paths still need fixing: [moving.md](https://github.com/dos2ai/agent-folders/blob/main/skills/reorg/moving.md) lists each one.
 
 **Does it need anything installed?** Claude Code, bash and Python 3 with its standard library. Run `project-session --test` and `load-check --test`.

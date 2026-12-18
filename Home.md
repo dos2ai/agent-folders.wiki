@@ -12,16 +12,15 @@ The rule underneath it: **the folder a session starts in decides what it loads.*
 | Understand why one session per project | [What loads, and when](What-Loads) |
 | Decide where a note, rule or skill goes | [Where knowledge goes](Where-Knowledge-Goes) |
 | Start work on one project | [Project sessions](Project-Sessions) |
-| Move an existing agent | [moving.md](https://github.com/dos2ai/agent-folders/blob/main/moving.md) |
-| Check what was tested | [TEST-RESULTS.md](https://github.com/dos2ai/agent-folders/blob/main/TEST-RESULTS.md) |
-| Get quick answers | [FAQ](FAQ) |
-
-## Install in one minute
+| Start a new agent from the template | [The template](The-Template) |
+| Move an existing agent | [moving.md](https://github.com/dos2ai/agent-folders/blob/main/skills/reorg/moving.md) |
+| Check what was tested | [TEST-RESULTS.md](https://github.com/dos2ai/agent-folders/blob/ma## Install in one minute
 
 ```
-git clone https://github.com/dos2ai/agent-folders ~/.claude/skills/agent-folders
-~/.claude/skills/agent-folders/project-session --test
-~/.claude/skills/agent-folders/load-check --test
+git clone https://github.com/dos2ai/agent-folders ~/src/agent-folders
+ln -s ~/src/agent-folders/skills/reorg ~/.claude/skills/reorg
+~/src/agent-folders/skills/reorg/project-session --test
+~/src/agent-folders/skills/reorg/load-check --test
 ```
 
-Then ask an agent to reorganize its folder with the `agent-folders` skill, and run `load-check` on its home and each project afterwards.
+Start a new agent by copying `agent/` ([how](The-Template)). For an existing agent, ask it to reorganize its folder with the `reorg` skill, then run `load-check` on its home and each project.
