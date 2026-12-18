@@ -10,7 +10,7 @@
 
 **The agent's skills are missing in the product repo.** Start with `project-session`, or add `--add-dir <agent home>` yourself.
 
-**Does `load-check` change anything?** No. It runs one short Haiku session with no tools and no saved session, from the folder you name, and prints what loaded.
+**Does `load-check` change anything?** No. It runs one short Haiku session with no tools and no saved session, from the folder you name, and prints what loaded. Run it only on folders you trust: their project hooks run during the check.
 
 **Can I move an agent's folder?** Yes, with a link at the old path. Memory, trust, worktrees, sandbox rules and scripts that compare real paths still need fixing: [moving.md](https://github.com/dos2ai/agent-folders/blob/main/moving.md) lists each one.
 
